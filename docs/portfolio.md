@@ -9,7 +9,7 @@
 - **Email** | [lizchokaram@gmail.com](mailto:lizchokaram@gmail.com)
 - **Phone** | +82-10-4432-0541
 - **Experience** | 4 years 8 months
-- **Portfolio** | [karamcho.github.io/portfolio](https://karamcho.github.io/portfolio/)
+- **Portfolio** | [karamcho.github.io/portfolio-global-business](https://karamcho.github.io/portfolio-global-business/)
 
 # 👩🏻‍💻 **Profile**
 

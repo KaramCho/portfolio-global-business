@@ -2,6 +2,8 @@
 
 **Shopify · React · TypeScript** 프론트엔드 개발자 포트폴리오. 단일 정적 페이지로 구성되어 있으며, 빌드 도구 없이 바로 열거나 정적 호스팅에 올릴 수 있습니다.
 
+**라이브 사이트:** [https://karamcho.github.io/portfolio-global-business/](https://karamcho.github.io/portfolio-global-business/)
+
 ---
 
 ## 특징
@@ -45,15 +47,15 @@ python3 -m http.server 8080
 
 ## GitHub에 올리기
 
-저장소: `git@github.com:KaramCho/portfolio.git`
+저장소: `git@github.com:KaramCho/portfolio-global-business.git`
 
 ```bash
-cd /path/to/portfolio
+cd /path/to/global-business-portfolio
 git init
 git add .
 git commit -m "Initial commit: static portfolio"
 git branch -M main
-git remote add origin git@github.com:KaramCho/portfolio.git
+git remote add origin git@github.com:KaramCho/portfolio-global-business.git
 git push -u origin main
 ```
 
